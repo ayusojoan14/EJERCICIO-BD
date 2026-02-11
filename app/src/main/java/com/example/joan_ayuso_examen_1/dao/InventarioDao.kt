@@ -16,7 +16,7 @@ import com.example.joan_ayuso_examen_1.modelo.Producto
 //Asi para implementar estas funciones solo tienes que llamar al DAO y la funcion
 
 @Dao
-interface Dao {
+interface InventarioDao {
     @Query ("SELECT * from Productos WHERE id = :id")
     suspend fun obtenerProducto(id: Int): Producto      //Podriamos poner mas obtenerLOQUESEA haciendo las consultas necesaria a su tabla
 

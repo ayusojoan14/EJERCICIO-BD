@@ -5,12 +5,13 @@ import androidx.room.Dao
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
+import com.example.joan_ayuso_examen_1.dao.InevntarioDao
 import com.example.joan_ayuso_examen_1.modelo.Producto
 
 
 @Database(entities = [Producto::class], version=1, exportSchema = false)
 abstract class BaseDatos: RoomDatabase() {
-    abstract fun dao(): Dao
+    abstract fun dao(): InevntarioDao
 
     companion object {
         @Volatile
